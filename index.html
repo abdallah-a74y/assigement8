@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="what-is-for-dinner" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Days+One&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style8.css">
+    <script src="script8.js"></script>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg main-bg main-color fs-5  w-100 z-3">
+        <div class="container-fluid px-4">
+            <div class="d-flex align-items-center">
+                <div class="nav-image rounded-pill d-flex align-items-center justify-content-center ">
+                    <i class="fa-solid fa-utensils text-white fs-5"></i>
+                </div>
+                <div>
+                    <h1 class="fs-4 text-black fw-bold m-0">What's For Dinner</h1>
+                    <p class="main-color fs-6 m-0">Your daily meal inspiration</p>
+                </div>
+            </div>
+            <button class="navbar-toggler  main-color border-0 bg-transparent" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars fs-4"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 d-flex flex-column flex-lg-row align-items-start  align-items-lg-center mt-3 mt-lg-0 gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link  d-flex align-items-center gap-3" href="#">
+                            <i class="fa-solid fa-bookmark fs-5"></i>
+                            <span class="d-lg-none">Saved Recipes</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link  d-flex align-items-center gap-3" href="#">
+                            <i class="fa-solid fa-clock-rotate-left fs-5"></i>
+                            <span class="d-lg-none">Recent</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link d-flex align-items-center gap-3" href="#">
+                            <i class="fa-solid fa-gear fs-5"></i>
+                            <span class="d-lg-none">Settings</span>
+                        </a>
+                    </li>
+                    <li class="nav-item d-flex align-items-center gap-3">
+                        <img src="imeges6\avatar-3.jpg" alt="avatar-3" class="rounded-pill imggg">
+                        <span class="nav-link d-lg-none ">Profile</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main class=" mx-auto px-3 py-5">
+        <section class="hero bg-white rounded-5 overflow-hidden mb-5" id="main-content">
+            <div class="cone d-grid gap-0" >
+                <div class="left-grid  overflow-hidden position-relative h-100">
+                    <img src="imeges6\photo1..jpg" alt="photo1" class="w-100 h-100 object-fit-cover">
+                    <div class="top-text position-absolute py-2 px-3 bg-white rounded-pill">
+                        <div class="d-flex align-items-center">
+                            <i class="fa-solid fa-star fs-6" style="color: #fdc700; margin-right: 8px;"></i>
+                            <span class="fs-6 text-black fw-semibold" style="margin-right: 8px;">4.8</span>
+                            <span class="fs-6 main-color">(234 reviews)</span>
+                        </div>
+                    </div>
+                    <div class="bottom-text p-5 rounded-4 position-absolute">
+                        <div class="bototo d-grid text-center gap-3">
+                            <div>
+                                <i class="fa-solid fa-clock fs-4 mb-2" style="color: #ff6900;"></i>
+                                <p class="main-color fs-6 m-0">Prep Time</p>
+                                <p class="fw-bold text-black fs-6 m-0">30 min</p>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-fire-burner fs-4 mb-2" style="color: #fb2c36;"></i>
+                                <p class="main-color fs-6 m-0">Cook Time</p>
+                                <p class="fw-bold text-black fs-6 m-0">60 min</p>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-users fs-4 mb-2" style="color: #2b7fff;"></i>
+                                <p class="main-color fs-6 m-0">Servings</p>
+                                <p class="fw-bold text-black fs-6 m-0">4 people</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="right-grid overflow-y-auto h-100 ">
+                    <div class="right-con d-flex flex-row gap-5 justify-content-between align-items-start mb-3">
+                        <div class="ordeeeer-1">
+                            <div class="d-flex align-items-center mb-3">
+                                <span class="green-sign fw-semibold py-1 px-3 rounded-pill"
+                                    id="green-sign">Intermediate</span>
+                                <span class="blue-sign fw-semibold py-1 px-3 rounded-pill" id="blue-sign">Asian</span>
+                            </div>
+                            <h3 class="fs-3 text-black fw-bold mb-2" id="big-h3">Pad Thai</h3>
+                            <p class="fs-6 main-color" id="text">Popular Thai stir-fried noodles with shrimp and peanuts
+                            </p>
+                        </div>
+                        <div class="ordeeeer-0 d-flex">
+                            <button class="rounded-3 d-flex align-items-center justify-content-center "
+                                style="margin-right: 8px;">
+                                <i class="fa-solid fa-bookmark fs-5"></i>
+                            </button>
+                            <button class="rounded-3 d-flex align-items-center justify-content-center ">
+                                <i class="fa-solid fa-share-nodes fs-5"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hiddeen p-4 rounded-2 mb-3" id="warning">
+                        <div class="d-flex align-items-center">
+                            <i class="fa-solid fa-triangle-exclamation fs-5" style="margin-right: 12px; color: #fb2c36;"></i>
+                            <div>
+                                <p class="fw-semibold fs-6 m-0" style="color: oklch(44.4% .177 26.899);">Extended Preparation Time</p>
+                                <p class="m-0" style="font-size: 14px; color: oklch(57.7% .245 27.325);">This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <ul class="nav nav-pills mb-3 d-flex justify-content-center fw-bold py-3" id="pills-tab"
+                            role="tablist"
+                            style="--bs-nav-pills-link-active-bg: oklch(96.9% .016 293.756); --bs-nav-link-color:rgb(87, 86, 86); --bs-nav-link-hover-color: var(--main-color);--bs-nav-pills-link-active-color:var(--main-color);">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link px-3 py-2 rounded-0 active" id="pills-Ingredients-tab"
+                                    data-bs-toggle="pill" data-bs-target="#pills-Ingredients" type="button" role="tab"
+                                    aria-controls="pills-Ingredients" aria-selected="true">
+                                    <i class="fa-solid fa-list-check"></i>
+                                    Ingredients
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link px-3 py-2 rounded-0" id="pills-Instructions-tab"
+                                    data-bs-toggle="pill" data-bs-target="#pills-Instructions" type="button" role="tab"
+                                    aria-controls="pills-Instructions" aria-selected="false">
+                                    <i class="fa-solid fa-book-open"></i>
+                                    Instructions
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link px-3 py-2 rounded-0" id="pills-Nutrition-tab"
+                                    data-bs-toggle="pill" data-bs-target="#pills-Nutrition" type="button" role="tab"
+                                    aria-controls="pills-Nutrition" aria-selected="false">
+                                    <i class="fa-solid fa-chart-pie"></i>
+                                    Nutrition
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link px-3 py-2 rounded-0" id="pills-Chef’s-Tips-tab"
+                                    data-bs-toggle="pill" data-bs-target="#pills-Chef’s-Tips" type="button" role="tab"
+                                    aria-controls="pills-Chef’s-Tips" aria-selected="false">
+                                    <i class="fa-solid fa-lightbulb"></i>
+                                    Chef’s Tips
+                                </button>
+                            </li>
+                        </ul>
+                        <div class="tab-content" id="pills-tabContent">
+                            <div class="tab-pane fade show active" id="pills-Ingredients" role="tabpanel"
+                                aria-labelledby="pills-Ingredients-tab" tabindex="0">
+                                <div class="tab-content overflow-y-auto" id="Ingredients-content">
+                                    <div class="bggg p-4 rounded-4">
+                                        <ul style="list-style: none;" id="Ingredients-list" class="m-0 p-0">
+                                            <li class="d-flex align-items-start mb-3">
+                                                <div
+                                                    class="liii text-white fw-bold rounded-pill d-flex align-items-center justify-content-center flex-shrink-0 ">
+                                                    1</div>
+                                                <span class="main-color">2 tablespoons green curry paste</span>
+                                            </li>
+                                            <li class="d-flex align-items-start mb-3">
+                                                <div
+                                                    class="liii text-white fw-bold rounded-pill d-flex align-items-center justify-content-center flex-shrink-0 ">
+                                                    2</div>
+                                                <span class="main-color">400ml coconut milk</span>
+                                            </li>
+                                            <li class="d-flex align-items-start mb-3">
+                                                <div
+                                                    class="liii text-white fw-bold rounded-pill d-flex align-items-center justify-content-center flex-shrink-0 ">
+                                                    3</div>
+                                                <span class="main-color">300g chicken breast, sliced</span>
+                                            </li>
+                                            <li class="d-flex align-items-start mb-3">
+                                                <div
+                                                    class="liii text-white fw-bold rounded-pill d-flex align-items-center justify-content-center flex-shrink-0 ">
+                                                    4</div>
+                                                <span class="main-color">1 red bell pepper, sliced</span>
+                                            </li>
+                                            <li class="d-flex align-items-start mb-3">
+                                                <div
+                                                    class="liii text-white fw-bold rounded-pill d-flex align-items-center justify-content-center flex-shrink-0 ">
+                                                    5</div>
+                                                <span class="main-color">100g green beans</span>
+                                            </li>
+                                            <li class="d-flex align-items-start mb-3">
+                                                <div
+                                                    class="liii text-white fw-bold rounded-pill d-flex align-items-center justify-content-center flex-shrink-0 ">
+                                                    6</div>
+                                                <span class="main-color">1 eggplant, cubed</span>
+                                            </li>
+                                            <li class="d-flex align-items-start mb-3">
+                                                <div
+                                                    class="liii text-white fw-bold rounded-pill d-flex align-items-center justify-content-center flex-shrink-0 ">
+                                                    7</div>
+                                                <span class="main-color">2 tablespoons fish sauce</span>
+                                            </li>
+                                            <li class="d-flex align-items-start mb-3">
+                                                <div
+                                                    class="liii text-white fw-bold rounded-pill d-flex align-items-center justify-content-center flex-shrink-0 ">
+                                                    8</div>
+                                                <span class="main-color">1 tablespoon palm sugar</span>
+                                            </li>
+                                            <li class="d-flex align-items-start mb-2">
+                                                <div
+                                                    class="liii text-white fw-bold rounded-pill d-flex align-items-center justify-content-center flex-shrink-0 ">
+                                                    9</div>
+                                                <span class="main-color">Fresh Thai basil leaves</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-Instructions" role="tabpanel"
+                                aria-labelledby="pills-Instructions-tab" tabindex="0">
+                                <div class="tab-content overflow-y-auto" id="Instructions-content">
+                                    <div id="Instructions-list">
+                                        <div class="d-flex align-items-start mb-3">
+                                            <div
+                                                class="divvv fs-5 text-white fw-bold rounded-4 d-flex align-items-center justify-content-center flex-shrink-0 ">
+                                                1</div>
+                                            <div class="pt-2" style="flex: 1;">
+                                                <p class="main-color fs-6">Soak rice noodles in warm water for 30
+                                                    minutes. Drain and set aside.</p>
+                                            </div>
+                                        </div>
+                                        <div class="d-flex align-items-start mb-3">
+                                            <div
+                                                class="divvv fs-5 text-white fw-bold rounded-4 d-flex align-items-center justify-content-center flex-shrink-0 ">
+                                                2</div>
+                                            <div class="pt-2" style="flex: 1;">
+                                                <p class="main-color fs-6">Mix tamarind paste, fish sauce, and palm
+                                                    sugar to make the sauce.</p>
+                                            </div>
+                                        </div>
+                                        <div class="d-flex align-items-start mb-3">
+                                            <div
+                                                class="divvv fs-5 text-white fw-bold rounded-4 d-flex align-items-center justify-content-center flex-shrink-0 ">
+                                                3</div>
+                                            <div class="pt-2" style="flex: 1;">
+                                                <p class="main-color fs-6">Heat wok over high heat. Scramble eggs and
+                                                    set aside.</p>
+                                            </div>
+                                        </div>
+                                        <div class="d-flex align-items-start mb-3">
+                                            <div
+                                                class="divvv fs-5 text-white fw-bold rounded-4 d-flex align-items-center justify-content-center flex-shrink-0 ">
+                                                4</div>
+                                            <div class="pt-2" style="flex: 1;">
+                                                <p class="main-color fs-6">Cook shrimp until pink. Add noodles and
+                                                    sauce, toss for 2-3 minutes.</p>
+                                            </div>
+                                        </div>
+                                        <div class="d-flex align-items-start mb-3">
+                                            <div
+                                                class="divvv fs-5 text-white fw-bold rounded-4 d-flex align-items-center justify-content-center flex-shrink-0 ">
+                                                5</div>
+                                            <div class="pt-2" style="flex: 1;">
+                                                <p class="main-color fs-6">Add scrambled eggs and bean sprouts. Toss
+                                                    everything together.</p>
+                                            </div>
+                                        </div>
+                                        <div class="d-flex align-items-start">
+                                            <div
+                                                class="divvv fs-5 text-white fw-bold rounded-4 d-flex align-items-center justify-content-center flex-shrink-0 ">
+                                                6</div>
+                                            <div class="pt-2" style="flex: 1;">
+                                                <p class="main-color fs-6">Serve topped with crushed peanuts, lime
+                                                    wedges, and cilantro.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-Nutrition" role="tabpanel"
+                                aria-labelledby="pills-Nutrition-tab" tabindex="0">
+                                <div class="tab-content overflow-y-auto" id="Nutrition-content">
+                                    <div id="Nutrition-list" class="Nutrition-list d-grid gap-3">
+                                        <div class="d-flex align-items-center justify-content-between p-3 rounded-3"
+                                            style="background-color: oklch(98.5% .002 247.839);">
+                                            <div class="d-flex align-items-center">
+                                                <div class="iconic rounded-2 d-flex align-items-center justify-content-center "
+                                                    style="background-color: oklch(95.4% .038 75.164);">
+                                                    <i class="fa-solid fa-fire"
+                                                        style="color: oklch(64.6% .222 41.116);"></i>
+                                                </div>
+                                                <span class="fs-6 main-color fw-medium ">Calories</span>
+                                            </div>
+                                            <div class="fs-5 text-black fw-bold " id="Calories-value">540 kcal</div>
+                                        </div>
+                                        <div class="d-flex align-items-center justify-content-between p-3 rounded-3"
+                                            style="background-color: oklch(98.5% .002 247.839);">
+                                            <div class="d-flex align-items-center">
+                                                <div class="iconic rounded-2 d-flex align-items-center justify-content-center "
+                                                    style="background-color: oklch(93.2% .032 255.585);">
+                                                    <i class="fa-solid fa-dumbbell"
+                                                        style="color: oklch(54.6% .245 262.881);"></i>
+                                                </div>
+                                                <span class="fs-6 main-color fw-medium ">Protein</span>
+                                            </div>
+                                            <div class="fs-5 text-black fw-bold " id="Calories-value">32g</div>
+                                        </div>
+                                        <div class="d-flex align-items-center justify-content-between p-3 rounded-3"
+                                            style="background-color: oklch(98.5% .002 247.839);">
+                                            <div class="d-flex align-items-center">
+                                                <div class="iconic rounded-2 d-flex align-items-center justify-content-center "
+                                                    style="background-color: oklch(97.3% .071 103.193);">
+                                                    <i class="fa-solid fa-wheat-awn"
+                                                        style="color: oklch(68.1% .162 75.834);"></i>
+                                                </div>
+                                                <span class="fs-6 main-color fw-medium ">Carbohydrates</span>
+                                            </div>
+                                            <div class="fs-5 text-black fw-bold " id="Calories-value">62g</div>
+                                        </div>
+                                        <div class="d-flex align-items-center justify-content-between p-3 rounded-3"
+                                            style="background-color: oklch(98.5% .002 247.839);">
+                                            <div class="d-flex align-items-center">
+                                                <div class="iconic rounded-2 d-flex align-items-center justify-content-center "
+                                                    style="background-color: oklch(93.6% .032 17.717);">
+                                                    <i class="fa-solid fa-droplet"
+                                                        style="color: oklch(57.7% .245 27.325);"></i>
+                                                </div>
+                                                <span class="fs-6 main-color fw-medium ">Fat</span>
+                                            </div>
+                                            <div class="fs-5 text-black fw-bold " id="Calories-value">16g</div>
+                                        </div>
+                                        <div class="d-flex align-items-center justify-content-between p-3 rounded-3"
+                                            style="background-color: oklch(98.5% .002 247.839);">
+                                            <div class="d-flex align-items-center">
+                                                <div class="iconic rounded-2 d-flex align-items-center justify-content-center "
+                                                    style="background-color: oklch(96.2% .044 156.743);">
+                                                    <i class="fa-solid fa-seedling"
+                                                        style="color: oklch(62.7% .194 149.214);"></i>
+                                                </div>
+                                                <span class="fs-6 main-color fw-medium ">Fiber</span>
+                                            </div>
+                                            <div class="fs-5 text-black fw-bold " id="Calories-value">4g</div>
+                                        </div>
+                                        <div class="d-flex align-items-center justify-content-between p-3 rounded-3"
+                                            style="background-color: oklch(98.5% .002 247.839);">
+                                            <div class="d-flex align-items-center">
+                                                <div class="iconic rounded-2 d-flex align-items-center justify-content-center "
+                                                    style="background-color: oklch(94.8% .028 342.258);">
+                                                    <i class="fa-solid fa-cube"
+                                                        style="color: oklch(59.2% .249 .584);"></i>
+                                                </div>
+                                                <span class="fs-6 main-color fw-medium ">Sodium</span>
+                                            </div>
+                                            <div class="fs-5 text-black fw-bold " id="Calories-value">1120mg</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-Chef’s-Tips" role="tabpanel"
+                                aria-labelledby="pills-Chef’s-Tips-tab" tabindex="0">
+                                <div class="tab-content overflow-y-auto" id="Tips-content">
+                                    <div id="Tips-list">
+                                        <div class="cardssss p-3 rounded-3 d-flex align-items-start mb-3">
+                                            <i class="fa-solid fa-circle-check fs-5 mt-1"
+                                                style="margin-right: 12px; color: #e17100;"></i>
+                                            <p class="main-color">Don't oversoak noodles or they'll be mushy</p>
+                                        </div>
+                                        <div class="cardssss p-3 rounded-3 d-flex align-items-start mb-3">
+                                            <i class="fa-solid fa-circle-check fs-5 mt-1"
+                                                style="margin-right: 12px; color: #e17100;"></i>
+                                            <p class="main-color">Cook on high heat for authentic wok flavor</p>
+                                        </div>
+                                        <div class="cardssss p-3 rounded-3 d-flex align-items-start mb-3">
+                                            <i class="fa-solid fa-circle-check fs-5 mt-1"
+                                                style="margin-right: 12px; color: #e17100;"></i>
+                                            <p class="main-color">Balance sweet, sour, and salty flavors</p>
+                                        </div>
+                                        <div class="cardssss p-3 rounded-3 d-flex align-items-start">
+                                            <i class="fa-solid fa-circle-check fs-5 mt-1"
+                                                style="margin-right: 12px; color: #e17100;"></i>
+                                            <p class="main-color">Prepare all ingredients before starting to cook</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pt-3 d-flex align-items-center mt-5" style="border-top: 1px solid #ebe6e7;">
+                            <button class="try-btn fs-6 py-3 px-4 text-white fw-semibold rounded-3" id="try-another-btn" onclick="sayHello()">
+                                <i class="fa-solid fa-rotate" style="margin-right: 8px;"></i>
+                                Try Another Recipe
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
